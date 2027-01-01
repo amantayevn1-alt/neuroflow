@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+*.tsbuildinfo
+# Копия скрипта Google с вписанным секретом — не публикуется
+*.local.gs
+next-env.d.ts
+
+# Локальные настройки Claude Code и установленные навыки — не часть сайта
+.claude/
